@@ -1,0 +1,36 @@
+# GSI Knowledge Centre — editorial development register
+
+Staging branch: gsi-v2.3-vercel-preview
+Canonical host: https://greatspaceinteriors.com
+Existing 50 articles: approximately 16634 body words. New independently written guides: 12, 5839 body words (headings included). Total approximate editorial corpus: 22473. Target: 47,000 words of useful educational content, inclusive of the existing corpus unless the owner specifies an additional 47,000 words. Current gap: 24527 words. No claim that word count itself improves search rankings.
+
+## Planned clusters and working total targets
+- Planning, design literacy, property readiness: 9,000 words
+- Room-specific decisions and bespoke space planning: 8,000 words
+- Materials, lighting, joinery and manufacturing: 10,000 words
+- Budget, BOQ and commercial evaluation: 8,000 words
+- Contractor selection, process, quality and handover: 8,000 words
+- Chennai property context, climate and maintenance: 4,000 words
+
+## Editorial rules
+- Keep each guide unique, focused on a real homeowner decision, with original project evidence where authorised. No fabricated credentials, project facts, testimonials, keyword volumes, pricing or claimed review.
+- Drafts require a real GSI technical review before search indexing. Record reviewer name, revision and source documents separately; update public attribution only after actual review.
+- Link from discovery to evaluation to relevant service and technical discussion. No forced enquiry or gated educational content.
+- Photos remain accurately attributed: archive inspiration vs real site photographs; obtain permission before publication.
+- Use crawlable HTML, unique metadata, canonical URLs, internal links and Article schema; no fabricated FAQ rich-result promises.
+- Preview remains noindex. Production sitemap is prepared but must not be submitted until the primary domain is live and reviewed.
+- Verify legacy journal URLs and redirect map, Search Console, Google Business Profile, analytics and consent, accessibility, Core Web Vitals and actual WhatsApp handover.
+
+## New guides
+- How to plan a luxury home interior before hiring a designer | Discovery | 569 words | knowledge-planning-a-luxury-home-interior.html
+- Premium versus luxury interiors: where does the difference come from? | Discovery | 504 words | knowledge-luxury-versus-premium-interiors.html
+- Choosing a design style for a Chennai home | Discovery | 517 words | knowledge-design-styles-for-chennai-homes.html
+- How to review a villa floor plan before interior design | Discovery | 472 words | knowledge-villa-floor-plan-interior-review.html
+- What to check before starting interiors in a new apartment | Discovery | 481 words | knowledge-apartment-possession-interior-readiness.html
+- How to allocate an interior budget without losing design quality | Evaluation | 499 words | knowledge-interior-budget-scope-allocation.html
+- What is an interior BOQ and how should a homeowner read it? | Evaluation | 482 words | knowledge-interior-boq-explained.html
+- How to compare interior design companies in Chennai | Evaluation | 481 words | knowledge-compare-interior-design-companies.html
+- Factory manufacturing and custom joinery: what homeowners should verify | Evaluation | 444 words | knowledge-manufacturing-custom-joinery-quality.html
+- Interior material specifications: how to evaluate samples before approval | Evaluation | 464 words | knowledge-material-samples-and-specifications.html
+- What happens in a serious interior design technical discussion? | Evaluation | 475 words | knowledge-technical-consultation-preparation.html
+- How to inspect residential interiors before handover | Evaluation | 451 words | knowledge-handover-snagging-quality-checks.html
