@@ -48,3 +48,16 @@ Existing 50 articles: approximately 16634 body words. New independently written 
 - Choosing hinges, runners and cabinet hardware for long-term use | Evaluation | 438 words | knowledge-interior-hardware-quality.html
 - Interior planning for humidity, coastal exposure and seasonal rain in Chennai | Evaluation | 460 words | knowledge-chennai-humidity-interior-maintenance.html
 - Planning a home office or study that fits a premium residence | Discovery | 455 words | knowledge-home-office-and-study-design.html
+
+## V2.7 — audience-focused commercial decision layer
+Added 10 individually authored guides (2781 body words including section headings) on approval, project readiness, scope, payments, variations, joinery, lighting, handover and technical decisions. The original 50 journal articles plus 34 knowledge guides now total approximately 30815 words. Remaining original 47,000-word target: 16185. Prioritise audience relevance over padding. No added price claims, fabricated case studies, guaranteed timelines or legal assertions.
+- What should a turnkey interior quotation actually include?
+- How to approve interior drawings before manufacturing
+- Managing design changes without losing cost or schedule control
+- How to evaluate interior payment milestones
+- Villa interiors: coordinating services and civil work before fit-out
+- Premium apartment fit-out: building access and association readiness
+- How to evaluate fitted cabinetry before installation
+- Planning lighting controls and maintenance access in a finished home
+- What to ask for in an interior handover and warranty record
+- The homeowner's decision checklist before committing to luxury interiors
