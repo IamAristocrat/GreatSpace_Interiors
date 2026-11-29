@@ -2,7 +2,7 @@
 
 Staging branch: gsi-v2.3-vercel-preview
 Canonical host: https://greatspaceinteriors.com
-Existing 50 articles: approximately 16634 body words. New independently written guides: 12, 5839 body words (headings included). Total approximate editorial corpus: 22473. Target: 47,000 words of useful educational content, inclusive of the existing corpus unless the owner specifies an additional 47,000 words. Current gap: 24527 words. No claim that word count itself improves search rankings.
+Existing 50 articles: approximately 16634 body words. New independently written guides: 24, 11400 body words (headings included). Total approximate editorial corpus: 28034. Target: 47,000 words of useful educational content, inclusive of the existing corpus unless the owner specifies an additional 47,000 words. Current gap: 18966 words. No claim that word count itself improves search rankings.
 
 ## Planned clusters and working total targets
 - Planning, design literacy, property readiness: 9,000 words
@@ -34,3 +34,17 @@ Existing 50 articles: approximately 16634 body words. New independently written 
 - Interior material specifications: how to evaluate samples before approval | Evaluation | 464 words | knowledge-material-samples-and-specifications.html
 - What happens in a serious interior design technical discussion? | Evaluation | 475 words | knowledge-technical-consultation-preparation.html
 - How to inspect residential interiors before handover | Evaluation | 451 words | knowledge-handover-snagging-quality-checks.html
+
+## Room planning and material evaluation expansion
+- Choosing the right kitchen layout for your home | Discovery | 507 words | knowledge-kitchen-layout-selection.html
+- Design a wardrobe around what you actually own | Discovery | 487 words | knowledge-wardrobe-internal-configuration.html
+- Planning a luxury living room for everyday family life | Discovery | 480 words | knowledge-luxury-living-room-layout.html
+- Designing a dining space for family meals and entertaining | Discovery | 472 words | knowledge-dining-room-and-entertaining.html
+- How to create a calm, functional primary bedroom | Discovery | 463 words | knowledge-bedroom-sanctuary-planning.html
+- Interior planning for a multigenerational family home | Discovery | 452 words | knowledge-multigenerational-home-design.html
+- Why lighting design should precede false-ceiling approval | Evaluation | 449 words | knowledge-lighting-plan-before-ceiling.html
+- Veneer, laminate and painted finishes: how to choose | Evaluation | 449 words | knowledge-wood-finishes-veneer-laminate.html
+- Selecting stone and countertop surfaces for a luxury kitchen | Evaluation | 449 words | knowledge-stone-countertop-selection.html
+- Choosing hinges, runners and cabinet hardware for long-term use | Evaluation | 438 words | knowledge-interior-hardware-quality.html
+- Interior planning for humidity, coastal exposure and seasonal rain in Chennai | Evaluation | 460 words | knowledge-chennai-humidity-interior-maintenance.html
+- Planning a home office or study that fits a premium residence | Discovery | 455 words | knowledge-home-office-and-study-design.html
