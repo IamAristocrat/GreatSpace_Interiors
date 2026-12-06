@@ -1,25 +1,31 @@
-name: Deploy to Hostinger
+name: Deploy verified GSI production to Hostinger
 on:
   workflow_dispatch:
+  push:
+    branches: [hostinger-v2.9-package]
+    paths: ['.github/workflows/deploy.yml']
 permissions:
   contents: read
+concurrency:
+  group: greatspaceinteriors-hostinger-production
+  cancel-in-progress: false
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/hostinger-v2.9-package'
     runs-on: ubuntu-latest
     steps:
-      - name: Check out website
-        uses: actions/checkout@v4
-      - name: Upload website with FTPS
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      - name: Checkout reviewed production source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          server-dir: ${{ secrets.FTP_SERVER_DIR }}
-          local-dir: ./
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/node_modules/**
-            README.md
+          persist-credentials: false
+      - name: Prepare and validate production website
+        run: |
+          python3 prepare-hostinger.py --approved
+          python3 -m zipfile -t hostinger-release.zip
+      - name: Verify configured destination and deploy static files only
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR }}
+        run: python3 deploy-hostinger-verified.py
